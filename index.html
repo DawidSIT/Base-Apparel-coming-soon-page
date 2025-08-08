@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <nav><img src="./img/logo.svg" width="1920" height="1080" class="img-logo" alt="logo base apparel"></nav>
+    <header>
+        <picture>
+            <source media="(min-width: 768px)" srcset="./img/hero-desktop.webp" />
+            <img src="./img/hero-mobile.webp" width="1920" height="1080" class="img-hero" alt="woman wearing stylish outfit" />
+        </picture>
+    </header>
+    <main>
+        <h1>WE'RE <br><span>COMING <br>SOON</span>
+        </h1>
+        <p>Hello fellow shoppers! We're currently building our new fashion store. Add your email below to stay
+            up-to-date with announcements and our launch deals.</p>
+        <form action="">
+            <div class="input-wrapper">
+                <input type="email" placeholder="Email Address">
+                <span class="overlay-text display"><img src="./img/icon-error.svg" class="error-icon" alt="icon-error"></span>
+            </div>
+            <button type="submit">
+                <img src="./img/icon-arrow.svg" alt="arrow">
+            </button>
+        </form>
+        <p class="error-message display">Please provide a valid email</p>
+    </main>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
